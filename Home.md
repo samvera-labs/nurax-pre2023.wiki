@@ -18,6 +18,7 @@ You can view the status of background jobs processed by sidekiq by visiting http
 
 **Nurax Community Helpers**
 To request access to one of these user types, please submit a github issue in Nurax!
+
 **1. Deploy Users:** Members of the community empowered to help manage the Nurax system. Helpers can:
 * deploy code
 * SSH into the box and do systems tasks like restarting passenger, editing config files, and anything else the deploy user has control over. 
