@@ -18,16 +18,16 @@ You can view the status of background jobs processed by sidekiq by visiting http
 
 **Nurax Community Helpers**
 
-1. Deploy Users: Members of the community empowered to help manage the Nurax system. Helpers can:
+**1. Deploy Users:** Members of the community empowered to help manage the Nurax system. Helpers can:
 * deploy code
 * SSH into the box and do systems tasks like restarting passenger, editing config files, and anything else the deploy user has control over. 
 * Anyone who can deploy code can use Capistrano to restart sidekiq
 * The sidekiq workers are managed/owned by the deploy user; so are all the hyrax config files, passenger, and the directories for things like derivatives.
 * Currently includes Mike Giarlo, Julie Allinson, Carolyn Cole, and Jenn Colt
 
-2. Github Repo Push Access: anyone with push access to the code repo can add admin users to the UI by editing the role_map.yml, then merging and deploying that change
+**2. Github Repo Push Access:** anyone with push access to the code repo can add admin users to the UI by editing the role_map.yml, then merging and deploying that change
 * Currently includes Mike Giarlo, Julie Allinson, Carolyn Cole, Jenn Colt, Jennifer Smith, Justin Coyne
 
-3. Nurax Repo Admins: Repo Managers who have Repo Admin Access to Nurax. 
+**3. Nurax Repo Admins:** Repo Managers who have Repo Admin Access to Nurax. 
 * Currently includes 
 
