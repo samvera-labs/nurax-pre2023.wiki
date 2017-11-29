@@ -12,7 +12,7 @@ You can view the status of background jobs processed by sidekiq by visiting http
 **Nurax Roles and Responsibilities:**
 
 **DCE staff: DCE staff are responsible for:**
-* Adding new Community Helpers/Deploy Users
+* Adding new Community Helpers: Deploy Users and Github Repo Push Users
 * Work that requires broader sudo privileges, like rebooting the machine or changing the apache config or restarting Solr or Fcrepo
 * Work that would result in a change in DCE’s AWS bill, like changing the instance size (to give it more CPU or memory) or adding or resizing disks.
 
