@@ -1,4 +1,4 @@
-Welcome to the nurax wiki!
+# Welcome to the nurax wiki!
 
 Nurax provides a minimal application wrapper around the Hyrax gem to allow testers and others to see the core functionality of the gem.  Nurax provides two work types in the repository: "Generic Work" and "Image".
 
