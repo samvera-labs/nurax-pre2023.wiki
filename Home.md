@@ -17,7 +17,7 @@ You can view the status of background jobs processed by sidekiq by visiting http
 * Work that would result in a change in DCE’s AWS bill, like changing the instance size (to give it more CPU or memory) or adding or resizing disks.
 
 **Nurax Community Helpers**
-To request access to one of these user types, please submit a github issue in Nurax!
+_To request access to one of these user types, please submit a github issue in Nurax!_
 
 **1. Deploy Users:** Members of the community empowered to help manage the Nurax system. Helpers can:
 * deploy code
