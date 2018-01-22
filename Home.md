@@ -24,7 +24,7 @@ _To request access to one of these user types, please submit a github issue in N
 * SSH into the box and do systems tasks like restarting passenger, editing config files, and anything else the deploy user has control over. 
 * Anyone who can deploy code can use Capistrano to restart sidekiq
 * The sidekiq workers are managed/owned by the deploy user; so are all the hyrax config files, passenger, and the directories for things like derivatives.
-* Currently includes Mike Giarlo, Julie Allinson, Carolyn Cole, and Jenn Colt
+* Currently includes Mike Giarlo, Julie Allinson, Carolyn Cole, Jenn Colt, Justin Coyne, and Lynnette Rayle
 
 **2. Github Repo Push Access:** anyone with push access to the code repo can add admin users to the UI by editing the role_map.yml, then merging and deploying that change
 * Currently includes Mike Giarlo, Julie Allinson, Carolyn Cole, Jenn Colt, Jennifer Smith, Justin Coyne
